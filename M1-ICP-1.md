@@ -1,7 +1,6 @@
 **This ICP is to Installation of Cloudera and visualize data with Hue**
 
-In this I have installed the cloudera application in the local device 
-![](https://github.com/PrakashRavella/BigDataProgramming/blob/master/M1%20ICP%201/Cloudera%20Installation.JPG)
+In this I have installed the cloudera application in the local Machine[](https://github.com/PrakashRavella/BigDataProgramming/blob/master/M1%20ICP%201/Cloudera%20Installation.JPG)
 
 
 We have used the commands to put the files in the hadoop 
