@@ -54,7 +54,7 @@ Final Output for the jobs completed
 
 The Input and executed files in HUE
 
-https://github.com/PrakashRavella/BigDataProgramming/blob/master/M1%20ICP2/Input%20Files%20in%20HUE.JPG
+![](https://github.com/PrakashRavella/BigDataProgramming/blob/master/M1%20ICP2/Input%20Files%20in%20HUE.JPG)
 
 ![](https://github.com/PrakashRavella/BigDataProgramming/blob/master/M1%20ICP2/Files%20In%20HUE.JPG)
 
