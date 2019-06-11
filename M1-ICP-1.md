@@ -15,7 +15,7 @@ hdfs dfs -appendToFile word_list.txt /user/hadoop/shakespeare.txt  in this we ha
 
 We have view  the file and append file in the HUE 
 
-https://github.com/PrakashRavella/BigDataProgramming/blob/master/M1%20ICP%201/FInal%20Output.JPG 
+![](https://github.com/PrakashRavella/BigDataProgramming/blob/master/M1%20ICP%201/FInal%20Output.JPG )
 
 
 
