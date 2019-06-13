@@ -46,14 +46,28 @@ Which country got medals for Shooting, year wise classification
 
 ![](https://github.com/PrakashRavella/BigDataProgramming/blob/master/M1%20ICP4/Documents/2.5.JPG)
 
+**Bonus Question :**
+In this i have created two tables 
+![](https://github.com/PrakashRavella/BigDataProgramming/blob/master/M1%20ICP4/Documents/petrol%201.JPG)
 
+and applied the select operation 
 
+![](https://github.com/PrakashRavella/BigDataProgramming/blob/master/M1%20ICP4/Documents/Join%20Operation.JPG)
 
+Second table 
 
+![](https://github.com/PrakashRavella/BigDataProgramming/blob/master/M1%20ICP4/Documents/petrol%202.JPG)
 
+We have applied the join operation for both tables 
 
+![](https://github.com/PrakashRavella/BigDataProgramming/blob/master/M1%20ICP4/Documents/Join%20Operation.JPG)
 
+The output is 
+![](https://github.com/PrakashRavella/BigDataProgramming/blob/master/M1%20ICP4/Documents/join%20output.JPG)
 
 
 We have applied the join operation and have selected only the ditributed name as shell 
 select distinct p1.distributed_id,p1.distributor_name,p1.amt_out,p2.vol_in,p2.vol_out,p2.year FROM petrol1 p1 JOIN petrol2 p2 ON(p1.distributed_name="shell");
+
+We have only selected shell customers 
+![](https://github.com/PrakashRavella/BigDataProgramming/blob/master/M1%20ICP4/Documents/shell.JPG)
