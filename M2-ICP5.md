@@ -55,7 +55,6 @@ what are the most common destinations in the dataset from location to location ?
 ![](https://github.com/PrakashRavella/BigDataProgramming/blob/master/M2%20ICP5/Documents/11.JPG)
 
 
-![](https://github.com/PrakashRavella/BigDataProgramming/blob/master/M2%20ICP5/Documents/16.JPG)
 
 
 
