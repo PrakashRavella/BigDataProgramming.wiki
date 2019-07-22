@@ -62,7 +62,7 @@ what are the most common destinations in the dataset from location to location ?
 what is the station with the highest ratio of in degrees but fewest out degrees. As in, what station acts as almost a pure trip sink. A station where trips end at but rarely start from.
 
 
-![](https://github.com/PrakashRavella/BigDataProgramming/blob/master/M2%20ICP5/Documents/13.JPG)4
+![](https://github.com/PrakashRavella/BigDataProgramming/blob/master/M2%20ICP5/Documents/13.JPG)
 
 
 
