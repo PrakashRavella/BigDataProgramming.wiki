@@ -6,6 +6,10 @@ b.Decision Tree
 
 Naïve Bayes
 
+Perform Naive Bayes classification on the adult dataset in which we have the based on the bayers therom 
+
+
+
 ![](https://github.com/PrakashRavella/BigDataProgramming/blob/master/M2%20ICP7/Documents/1.JPG)
 
 
@@ -18,6 +22,8 @@ Naïve Bayes
 
 
 b.Decision Tree
+
+we have worked on the data in conditions based on the many  condition statements  
 
 
 ![](https://github.com/PrakashRavella/BigDataProgramming/blob/master/M2%20ICP7/Documents/4.JPG)
@@ -33,7 +39,10 @@ b.Decision Tree
 ![](https://github.com/PrakashRavella/BigDataProgramming/blob/master/M2%20ICP7/Documents/7.JPG)
 
 
+
 c.Random Forest
+
+We have worked on this and have used the Random Forest and Submitted the documents 
 
 ![](https://github.com/PrakashRavella/BigDataProgramming/blob/master/M2%20ICP7/Documents/8.JPG)
 
