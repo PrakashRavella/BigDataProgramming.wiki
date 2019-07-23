@@ -78,6 +78,10 @@ Linear Regression
 
 Logistic Regression : 
 
+Perform Logistic regression on car dataset. Logistic regression is another regression model used for classification as well. 
+
+
+
 
 ![](https://github.com/PrakashRavella/BigDataProgramming/blob/master/M2%20ICP7/Documents/15.JPG)
 
